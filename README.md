@@ -28,6 +28,6 @@ switchd \
 It exits whenever devices disappear, and expects to be restarted when it
 happens. Dynamic reconfiguration wasn't worth the hassle.
 
-## Contact
+## How to discuss
 
-Go to #kennylevinsen @ chat.freenode.net to discuss.
+Go to #kennylevinsen @ irc.libera.chat to discuss, or use [~kennylevinsen/public-inbox@lists.sr.ht](https://lists.sr.ht/~kennylevinsen/public-inbox).
